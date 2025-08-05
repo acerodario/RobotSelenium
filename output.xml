@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.12.2 on win32)" generated="2024-06-07T14:40:00.533957" rpa="false" schemaversion="5">
+<suite id="s1" name="Registrarse" source="c:\Users\Acero\OneDrive\Escritorio\garantizarRobot\robotppi\registrarse.robot">
+<test id="s1-t1" name="Navegar por el sitio y registrarse" line="12">
+<kw name="Registro con Datos del Excel">
+<kw name="Iniciar Grabación de Video">
+<kw name="Start Video Recording" owner="ScreenCapLibrary">
+<msg time="2024-06-07T14:40:06.671571" level="INFO">Automatically setting a fps of 7.0</msg>
+<arg>output=video.mp4</arg>
+<doc>Starts the recording of a video in the background with the specified ``name``.
+The recording can be stopped by calling the `Stop Video Recording` keyword.</doc>
+<status status="PASS" start="2024-06-07T14:40:04.511474" elapsed="2.177686"/>
+</kw>
+<status status="PASS" start="2024-06-07T14:40:04.499476" elapsed="2.191796"/>
+</kw>
+<kw name="Abrir el navegador y cargar la página">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:06.700783" level="INFO">Opening browser 'chrome' to base url 'http://localhost:5173/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2024-06-07T14:40:06.694783" elapsed="5.034864"/>
+</kw>
+<status status="PASS" start="2024-06-07T14:40:06.691782" elapsed="5.039863"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:11.740645" level="INFO">Clicking element 'xpath=//a[contains(text(),'Inicio')]'.</msg>
+<arg>xpath=//a[contains(text(),'Inicio')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:11.734645" elapsed="0.237144"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2024-06-07T14:40:14.979079" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2024-06-07T14:40:11.973787" elapsed="3.006298"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:14.983085" level="INFO">Clicking element 'xpath=//a[contains(text(),'Contacto')]'.</msg>
+<arg>xpath=//a[contains(text(),'Contacto')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:14.981083" elapsed="0.089995"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2024-06-07T14:40:18.077430" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2024-06-07T14:40:15.073079" elapsed="3.004351"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:18.081430" level="INFO">Clicking element 'xpath=//a[contains(text(),'Conocenos')]'.</msg>
+<arg>xpath=//a[contains(text(),'Conocenos')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:18.079430" elapsed="0.182772"/>
+</kw>
+<kw name="Scroll hasta el final">
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:18.278203" level="INFO">Executing JavaScript:
+window.scrollTo(0, document.body.scrollHeight);
+Without any arguments.</msg>
+<arg>window.scrollTo(0, document.body.scrollHeight);</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2024-06-07T14:40:18.273203" elapsed="0.047516"/>
+</kw>
+<status status="PASS" start="2024-06-07T14:40:18.266203" elapsed="0.056517"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2024-06-07T14:40:21.328995" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2024-06-07T14:40:18.325720" elapsed="3.004276"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:21.335996" level="INFO">Clicking element 'xpath=//a[@class='nav-link dropdown-toggle']'.</msg>
+<arg>xpath=//a[@class='nav-link dropdown-toggle']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:21.332997" elapsed="0.137000"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2024-06-07T14:40:24.476290" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2024-06-07T14:40:21.472997" elapsed="3.004296"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:24.480296" level="INFO">Clicking element 'xpath=//a[contains(@class,'dropdown-item') and contains(text(),'Registrarse')]'.</msg>
+<arg>xpath=//a[contains(@class,'dropdown-item') and contains(text(),'Registrarse')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:24.478285" elapsed="0.114517"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2024-06-07T14:40:29.597574" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2024-06-07T14:40:24.593801" elapsed="5.006764"/>
+</kw>
+<kw name="Formatear y Llenar Formulario de Registro">
+<kw name="Formatear Fecha">
+<kw name="Convert Date" owner="DateTime">
+<msg time="2024-06-07T14:40:29.628561" level="INFO">${fecha formateada} = 02/05/2024</msg>
+<var>${fecha formateada}</var>
+<arg>${fecha}</arg>
+<arg>result_format=%d/%m/%Y</arg>
+<doc>Converts between supported `date formats`.</doc>
+<status status="PASS" start="2024-06-07T14:40:29.616561" elapsed="0.012999"/>
+</kw>
+<return>
+<value>${fecha formateada}</value>
+<status status="PASS" start="2024-06-07T14:40:29.631559" elapsed="0.000999"/>
+</return>
+<msg time="2024-06-07T14:40:29.635559" level="INFO">${Fecha nacimiento formateada} = 02/05/2024</msg>
+<var>${Fecha nacimiento formateada}</var>
+<arg>${Fecha nacimiento}</arg>
+<status status="PASS" start="2024-06-07T14:40:29.611565" elapsed="0.024994"/>
+</kw>
+<kw name="Llenar Formulario de Registro">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:29.654564" level="INFO">Typing text '9462804' into text field 'id=inputCedula'.</msg>
+<arg>id=inputCedula</arg>
+<arg>${Cedula}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:29.652563" elapsed="0.326258"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:29.984821" level="INFO">Typing text 'dario' into text field 'id=inputNombre'.</msg>
+<arg>id=inputNombre</arg>
+<arg>${Nombre}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:29.980828" elapsed="0.164994"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:30.151821" level="INFO">Typing text 'usuga' into text field 'id=inputApellido1'.</msg>
+<arg>id=inputApellido1</arg>
+<arg>${Primer Apellido}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:30.147819" elapsed="0.162816"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:30.314636" level="INFO">Typing text 'acero' into text field 'id=inputApellido2'.</msg>
+<arg>id=inputApellido2</arg>
+<arg>${Segundo Apellido}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:30.312638" elapsed="0.179749"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:30.499445" level="INFO">Typing text '02/05/2024' into text field 'id=inputFechaNac'.</msg>
+<arg>id=inputFechaNac</arg>
+<arg>${Fecha nacimiento}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:30.495387" elapsed="0.154233"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:30.653620" level="INFO">Typing text '3202918163' into text field 'id=inputTelefono'.</msg>
+<arg>id=inputTelefono</arg>
+<arg>${Telefono}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:30.650620" elapsed="0.207866"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:30.865486" level="INFO">Typing text 'funcional2@gmail.com' into text field 'id=inputCorreo'.</msg>
+<arg>id=inputCorreo</arg>
+<arg>${Correo electronico}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:30.861485" elapsed="0.192215"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:31.061699" level="INFO">Typing text 'pepe1234' into text field 'id=inputContraseña1'.</msg>
+<arg>id=inputContraseña1</arg>
+<arg>${Contraseña}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:31.055699" elapsed="0.188002"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:31.248698" level="INFO">Typing text 'pepe1234' into text field 'id=inputContraseña2'.</msg>
+<arg>id=inputContraseña2</arg>
+<arg>${Confirmar Contraseña}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:31.245699" elapsed="0.193105"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2024-06-07T14:40:31.446804" level="INFO">Clicking element 'xpath=//button[@class='btn btn-primary' and contains(text(),'Registrar')]'.</msg>
+<arg>xpath=//button[@class='btn btn-primary' and contains(text(),'Registrar')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2024-06-07T14:40:31.442805" elapsed="0.134999"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2024-06-07T14:40:33.582021" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2024-06-07T14:40:31.579819" elapsed="2.003217"/>
+</kw>
+<arg>${Cedula}</arg>
+<arg>${Nombre}</arg>
+<arg>${Primer Apellido}</arg>
+<arg>${Segundo Apellido}</arg>
+<arg>${Fecha nacimiento formateada}</arg>
+<arg>${Telefono}</arg>
+<arg>${Correo electronico}</arg>
+<arg>${Contraseña}</arg>
+<arg>${Confirmar Contraseña}</arg>
+<status status="PASS" start="2024-06-07T14:40:29.638559" elapsed="3.945471"/>
+</kw>
+<arg>${Cedula}</arg>
+<arg>${Nombre}</arg>
+<arg>${Primer Apellido}</arg>
+<arg>${Segundo Apellido}</arg>
+<arg>${Fecha nacimiento}</arg>
+<arg>${Telefono}</arg>
+<arg>${Correo electronico}</arg>
+<arg>${Contraseña}</arg>
+<arg>${Confirmar Contraseña}</arg>
+<status status="PASS" start="2024-06-07T14:40:29.602561" elapsed="3.982468"/>
+</kw>
+<kw name="Cerrar la ventana">
+<kw name="Close Window" owner="SeleniumLibrary">
+<doc>Closes currently opened and selected browser window/tab.</doc>
+<status status="PASS" start="2024-06-07T14:40:33.590036" elapsed="0.143000"/>
+</kw>
+<status status="PASS" start="2024-06-07T14:40:33.587034" elapsed="0.149002"/>
+</kw>
+<arg>Cedula=9462804</arg>
+<arg>Nombre=dario</arg>
+<arg>Primer Apellido=usuga</arg>
+<arg>Segundo Apellido=acero</arg>
+<arg>Fecha nacimiento=2024-05-02 00:00:00</arg>
+<arg>Telefono=3202918163</arg>
+<arg>Correo electronico=funcional2@gmail.com</arg>
+<arg>Contraseña=pepe1234</arg>
+<arg>Confirmar Contraseña=pepe1234</arg>
+<status status="PASS" start="2024-06-07T14:40:04.488514" elapsed="29.251522"/>
+</kw>
+<status status="PASS" start="2024-06-07T14:40:04.476799" elapsed="29.270238"/>
+</test>
+<status status="PASS" start="2024-06-07T14:40:00.564068" elapsed="33.197968"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="Registrarse">Registrarse</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2024-06-07T14:40:00.502217" level="WARN">Error in file 'c:\Users\Acero\OneDrive\Escritorio\garantizarRobot\robotppi\registrarse.robot' on line 55: The '[Return]' setting is deprecated. Use the 'RETURN' statement instead.</msg>
+</errors>
+</robot>
